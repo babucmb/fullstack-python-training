@@ -1,5 +1,5 @@
 # Libraries
-import joblib  # To use the model and scaler
+import joblib  # To use the model and scaler's
 import pandas as pd    # receive user input in dataframe format
 import streamlit as st  # to build frontend
 from pathlib import Path   # help to access the files in the folder
