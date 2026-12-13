@@ -1,4 +1,5 @@
 # Posting the request using pydantic
+# Pydantic:- is data type finding where which data type we are taking as a input...
 # post api call is used to store the data at server side
 from fastapi import FastAPI
 
